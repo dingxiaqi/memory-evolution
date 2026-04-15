@@ -1,0 +1,9 @@
+{
+  "name": "memory-evolution",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Memory decay and rehydration system for OpenClaw agents",
+  "dependencies": {
+    "@lancedb/lancedb": "^0.27.0"
+  }
+}
