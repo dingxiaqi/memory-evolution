@@ -4,8 +4,8 @@
  * Rehydrate a decayed memory entry by searching session transcripts.
  * 
  * Usage:
- *   node rehydrate.mjs --sid 9c919439 --topic "投资策略"
- *   node rehydrate.mjs --sid 9c919439 --topic "投资策略" --apply
+ *   node rehydrate.mjs --sid <session_id> --topic "topic"
+ *   node rehydrate.mjs --sid <session_id> --topic "topic" --apply
  */
 
 import * as lancedb from "@lancedb/lancedb";
