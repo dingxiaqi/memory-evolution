@@ -27,7 +27,7 @@ Session JSONL → archive to MEMORY.md (with session ID) → decay over time →
 ollama pull bge-m3
 
 # 2. Clone into your OpenClaw skills directory
-git clone https://github.com/your-username/memory-evolution.git ~/.openclaw/workspace/skills/memory-evolution
+git clone https://github.com/dingxiaqi/memory-evolution.git ~/.openclaw/workspace/skills/memory-evolution
 
 # 3. Install dependencies
 cd ~/.openclaw/workspace/skills/memory-evolution
